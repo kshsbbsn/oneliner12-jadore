@@ -1,8 +1,8 @@
 # Kitchen Perfumery: An Inspired-by J'adore Recipe
 
 [![make.fun bounty](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
-[![rank](https://make.fun/badge/kshsbbsn/oneliner12-jadore/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard)
-[![reward](https://make.fun/badge/kshsbbsn/oneliner12-jadore/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/kshsbbsn/oneliner12-jadore/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/kshsbbsn/oneliner12-jadore/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard)
 
 A short, beginner-friendly DIY perfume recipe inspired by J'adore's public notes — an original inspired-by blend, not Dior's proprietary formula. `main.ts` writes the recipe to `/output/entry.txt` (falling back to `./entry.txt`) and prints it.
 
